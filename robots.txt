@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+
+# Disallow private and staging directories
+Disallow: /staging/
+Disallow: /cgi-bin/
+Disallow: /tmp/
+Disallow: /private/
+Disallow: /mock-cgi-bins/
+
+# Sitemap location
+Sitemap: https://www.kabianga.ac.ke/sitemap.xml
